@@ -33,7 +33,6 @@ public class cardController : MonoBehaviour
         for (int i = 0; i < 12; i++)
         {
             GameObject card = Instantiate(doubleChosenCards[i], gridTransform);
-            //card.transform.localPosition = new Vector3((i % 4) * 2, (i / 4) * -3, 0);
         }
     }
 }
