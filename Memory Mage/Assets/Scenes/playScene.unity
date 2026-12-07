@@ -227,7 +227,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 472f7046243945141834008b24ee282f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::cardController
-  cardPrefabs: []
+  cardPrefabs:
+  - {fileID: 1052045157606509184, guid: e1b0f18510cbd1d4aa4be7ced62e5bd2, type: 3}
+  - {fileID: 1052045157606509184, guid: d861f883dfedfbb4eb79223b7dcb0478, type: 3}
+  - {fileID: 1052045157606509184, guid: 29a202a5c6467e84c964a2eb24fe9794, type: 3}
+  - {fileID: 1052045157606509184, guid: 42fe5bcb7287a9d438317f673f4ba6ce, type: 3}
+  - {fileID: 1052045157606509184, guid: 310bfcf9124147747b543ec753ea9325, type: 3}
+  - {fileID: 1052045157606509184, guid: 6053f19a12d501e42b68e8376feacda2, type: 3}
+  - {fileID: 1052045157606509184, guid: 6edb4a1a827470e4cbd1b1cc03e61a2a, type: 3}
+  - {fileID: 1052045157606509184, guid: adc4785a1d8295047b3becd2e3fbf8e0, type: 3}
+  - {fileID: 1052045157606509184, guid: 40de10f84fc84a5428a5b28c00e65a37, type: 3}
   gridTransform: {fileID: 20602140}
 --- !u!1 &491527348
 GameObject:
