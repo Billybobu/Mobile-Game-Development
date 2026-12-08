@@ -29,4 +29,10 @@ public class enemy : MonoBehaviour
         int tempDamage = Random.Range(damage - 2, damage + 3);
         Debug.Log("Enemy attacks for " + tempDamage + " damage!");
     }
+
+    public void Die()
+    {
+        Debug.Log("Enemy has died!");
+        Destroy(gameObject);
+    }
 }
