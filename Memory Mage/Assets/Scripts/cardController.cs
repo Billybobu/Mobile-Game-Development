@@ -44,6 +44,7 @@ public class cardController : MonoBehaviour
         }
     }
 
+    // This method deletes all the cards in the gridTransform
     void DeleteCards()
     {
         foreach (Transform child in gridTransform)
@@ -70,19 +71,20 @@ public class cardController : MonoBehaviour
         }
     }
 
+    // This coroutine checks if the two selected cards match. If they do, it increments the match count and checks the type of the matched spell. If all matches are found, it deletes the cards and spawns new ones. If they don't match, it hides them again.
     IEnumerator CheckMatch()
     {
         isCheckingMatch = true; // Set the flag to prevent selecting more than two cards
         yield return new WaitForSeconds(1f); // Wait for 1 second before checking for a match
         if (firstSelected.GetComponent<card>().iconSprite == secondSelected.GetComponent<card>().iconSprite)
         {
-            Debug.Log("Match found!");
             matchCount++; // Increment the match count
             SpellTypeCheck(); // Call the SpellTypeCheck method to check the type of the matched spell
             if (matchCount >= 6) 
             {
                 DeleteCards(); // Delete all cards from the grid
                 SpawnCards(); // Spawn new cards
+                matchCount = 0; // Reset the match count for the next round
             }
         }
         else
