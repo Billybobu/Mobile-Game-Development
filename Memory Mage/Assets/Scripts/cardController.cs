@@ -17,6 +17,8 @@ public class cardController : MonoBehaviour
 
     public bool isCheckingMatch = false; // Flag to prevent selecting more than two cards at a time
 
+    int matchCount = 0; // Counter to keep track of the number of matches found
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -39,6 +41,14 @@ public class cardController : MonoBehaviour
         {
             GameObject card = Instantiate(doubleChosenCards[i], gridTransform);
             card.GetComponent<card>().cardController = this; // Set the cardController reference in the card script
+        }
+    }
+
+    void DeleteCards()
+    {
+        foreach (Transform child in gridTransform)
+        {
+            Destroy(child.gameObject);
         }
     }
 
@@ -67,7 +77,13 @@ public class cardController : MonoBehaviour
         if (firstSelected.GetComponent<card>().iconSprite == secondSelected.GetComponent<card>().iconSprite)
         {
             Debug.Log("Match found!");
+            matchCount++; // Increment the match count
             SpellTypeCheck(); // Call the SpellTypeCheck method to check the type of the matched spell
+            if (matchCount >= 6) 
+            {
+                DeleteCards(); // Delete all cards from the grid
+                SpawnCards(); // Spawn new cards
+            }
         }
         else
         {
@@ -91,7 +107,7 @@ public class cardController : MonoBehaviour
             } 
             else if (firstSelected.CompareTag("Frost")) 
             {
-                Debug.Log("Water spell selected!");
+                Debug.Log("Frost spell selected!");
             } 
             else if (firstSelected.CompareTag("Heal")) 
             {
