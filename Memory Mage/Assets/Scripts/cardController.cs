@@ -12,6 +12,11 @@ public class cardController : MonoBehaviour
 
     public Transform gridTransform; // The parent transform where the cards will be instantiated
 
+    GameObject firstSelected;
+    GameObject secondSelected;
+
+    public bool isCheckingMatch = false; // Flag to prevent selecting more than two cards at a time
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -43,6 +48,36 @@ public class cardController : MonoBehaviour
         if (selectedCard.isSelected == false)
         {
             selectedCard.Show();
+            if (firstSelected == null)
+            {
+                firstSelected = selectedCard.gameObject;
+            }
+            else if (secondSelected == null)
+            {
+                secondSelected = selectedCard.gameObject;
+                StartCoroutine(CheckMatch());
+            }
         }
+    }
+
+    IEnumerator CheckMatch()
+    {
+        isCheckingMatch = true; // Set the flag to prevent selecting more than two cards
+        yield return new WaitForSeconds(1f); // Wait for 1 second before checking for a match
+        if (firstSelected.GetComponent<card>().iconSprite == secondSelected.GetComponent<card>().iconSprite)
+        {
+            // If the two selected cards match, you can add logic here to handle matched cards (e.g., disable them, play a sound, etc.)
+            Debug.Log("Match found!");
+        }
+        else
+        {
+            // If the two selected cards do not match, hide them again
+            firstSelected.GetComponent<card>().Hide();
+            secondSelected.GetComponent<card>().Hide();
+        }
+        // Reset the selected cards for the next turn
+        firstSelected = null;
+        secondSelected = null;
+        isCheckingMatch = false; // Reset the flag to allow selecting cards again
     }
 }

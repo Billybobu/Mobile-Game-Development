@@ -30,7 +30,9 @@ public class card : MonoBehaviour
 
     public void OnCardClicked()
     {
-        // This method is called when the card is clicked. It notifies the cardController that this card has been selected.
-        cardController.SetCardSelected(this);
+        if (cardController.isCheckingMatch == false)
+        {
+            cardController.SetCardSelected(this);
+        }
     }
 }
