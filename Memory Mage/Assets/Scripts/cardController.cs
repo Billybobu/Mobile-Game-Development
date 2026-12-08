@@ -33,6 +33,16 @@ public class cardController : MonoBehaviour
         for (int i = 0; i < 12; i++)
         {
             GameObject card = Instantiate(doubleChosenCards[i], gridTransform);
+            card.GetComponent<card>().cardController = this; // Set the cardController reference in the card script
+        }
+    }
+
+    // This method is called when a card is selected. It checks if the card is not already selected and calls the Show() method on the card to reveal it.
+    public void SetCardSelected(card selectedCard)
+    {
+        if (selectedCard.isSelected == false)
+        {
+            selectedCard.Show();
         }
     }
 }
