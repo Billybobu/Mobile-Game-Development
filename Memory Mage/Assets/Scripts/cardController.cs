@@ -12,6 +12,13 @@ public class cardController : MonoBehaviour
 
     public Transform gridTransform; // The parent transform where the cards will be instantiated
 
+    GameObject firstSelected;
+    GameObject secondSelected;
+
+    public bool isCheckingMatch = false; // Flag to prevent selecting more than two cards at a time
+
+    int matchCount = 0; // Counter to keep track of the number of matches found
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -33,6 +40,105 @@ public class cardController : MonoBehaviour
         for (int i = 0; i < 12; i++)
         {
             GameObject card = Instantiate(doubleChosenCards[i], gridTransform);
+            card.GetComponent<card>().cardController = this; // Set the cardController reference in the card script
+        }
+    }
+
+    // This method deletes all the cards in the gridTransform
+    void DeleteCards()
+    {
+        foreach (Transform child in gridTransform)
+        {
+            Destroy(child.gameObject);
+        }
+    }
+
+    // This method is called when a card is selected. It checks if the card is not already selected and calls the Show() method on the card to reveal it.
+    public void SetCardSelected(card selectedCard)
+    {
+        if (selectedCard.isSelected == false)
+        {
+            selectedCard.Show();
+            if (firstSelected == null)
+            {
+                firstSelected = selectedCard.gameObject;
+            }
+            else if (secondSelected == null)
+            {
+                secondSelected = selectedCard.gameObject;
+                StartCoroutine(CheckMatch());
+            }
+        }
+    }
+
+    // This coroutine checks if the two selected cards match. If they do, it increments the match count and checks the type of the matched spell. If all matches are found, it deletes the cards and spawns new ones. If they don't match, it hides them again.
+    IEnumerator CheckMatch()
+    {
+        isCheckingMatch = true; // Set the flag to prevent selecting more than two cards
+        yield return new WaitForSeconds(1f); // Wait for 1 second before checking for a match
+        if (firstSelected.GetComponent<card>().iconSprite == secondSelected.GetComponent<card>().iconSprite)
+        {
+            matchCount++; // Increment the match count
+            SpellTypeCheck(); // Call the SpellTypeCheck method to check the type of the matched spell
+            if (matchCount >= 6) 
+            {
+                DeleteCards(); // Delete all cards from the grid
+                SpawnCards(); // Spawn new cards
+                matchCount = 0; // Reset the match count for the next round
+            }
+        }
+        else
+        {
+            // If the two selected cards do not match, hide them again
+            firstSelected.GetComponent<card>().Hide();
+            secondSelected.GetComponent<card>().Hide();
+        }
+        // Reset the selected cards for the next turn
+        firstSelected = null;
+        secondSelected = null;
+        isCheckingMatch = false; // Reset the flag to allow selecting cards again
+    }
+
+    void SpellTypeCheck() 
+    {
+        if (firstSelected != null) 
+        {
+            if (firstSelected.CompareTag("Fire")) 
+            {
+                Debug.Log("Fire spell selected!");
+            } 
+            else if (firstSelected.CompareTag("Frost")) 
+            {
+                Debug.Log("Frost spell selected!");
+            } 
+            else if (firstSelected.CompareTag("Heal")) 
+            {
+                Debug.Log("Heal spell selected!");
+            }
+            else if (firstSelected.CompareTag("Poison"))
+            {
+                Debug.Log("Poison spell selected!");
+            }
+            else if (firstSelected.CompareTag("Acid"))
+            {
+                Debug.Log("Acid spell selected!");
+            }
+            else if (firstSelected.CompareTag("Vamp"))
+            {
+                Debug.Log("Vampirism spell selected!");
+            }
+            else if (firstSelected.CompareTag("Shield"))
+            {
+                Debug.Log("Shield spell selected!");
+            }
+            else if (firstSelected.CompareTag("Earth"))
+            {
+                Debug.Log("Earth spell selected!");
+            }
+            else if (firstSelected.CompareTag("Psychic"))
+            {
+                Debug.Log("Psychic spell selected!");
+            }
         }
     }
 }

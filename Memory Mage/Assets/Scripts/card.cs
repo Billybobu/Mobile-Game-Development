@@ -12,6 +12,8 @@ public class card : MonoBehaviour
 
     public bool isSelected = false; // A flag to indicate whether the card is currently selected (revealed) or not.
 
+    public cardController cardController; // Reference to the cardController script to notify when the card is selected.
+
     // This method is called to reveal the card's icon. It sets the iconImage's sprite to the iconSprite and marks the card as selected.
     public void Show()
     {
@@ -24,5 +26,13 @@ public class card : MonoBehaviour
     {
         iconImage.sprite = hiddenSprite;
         isSelected = false;
+    }
+
+    public void OnCardClicked()
+    {
+        if (cardController.isCheckingMatch == false)
+        {
+            cardController.SetCardSelected(this);
+        }
     }
 }
