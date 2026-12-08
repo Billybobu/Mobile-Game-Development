@@ -66,8 +66,8 @@ public class cardController : MonoBehaviour
         yield return new WaitForSeconds(1f); // Wait for 1 second before checking for a match
         if (firstSelected.GetComponent<card>().iconSprite == secondSelected.GetComponent<card>().iconSprite)
         {
-            // If the two selected cards match, you can add logic here to handle matched cards (e.g., disable them, play a sound, etc.)
             Debug.Log("Match found!");
+            SpellTypeCheck(); // Call the SpellTypeCheck method to check the type of the matched spell
         }
         else
         {
@@ -79,5 +79,48 @@ public class cardController : MonoBehaviour
         firstSelected = null;
         secondSelected = null;
         isCheckingMatch = false; // Reset the flag to allow selecting cards again
+    }
+
+    void SpellTypeCheck() 
+    {
+        if (firstSelected != null) 
+        {
+            if (firstSelected.CompareTag("Fire")) 
+            {
+                Debug.Log("Fire spell selected!");
+            } 
+            else if (firstSelected.CompareTag("Frost")) 
+            {
+                Debug.Log("Water spell selected!");
+            } 
+            else if (firstSelected.CompareTag("Heal")) 
+            {
+                Debug.Log("Heal spell selected!");
+            }
+            else if (firstSelected.CompareTag("Poison"))
+            {
+                Debug.Log("Poison spell selected!");
+            }
+            else if (firstSelected.CompareTag("Acid"))
+            {
+                Debug.Log("Acid spell selected!");
+            }
+            else if (firstSelected.CompareTag("Vamp"))
+            {
+                Debug.Log("Vampirism spell selected!");
+            }
+            else if (firstSelected.CompareTag("Shield"))
+            {
+                Debug.Log("Shield spell selected!");
+            }
+            else if (firstSelected.CompareTag("Earth"))
+            {
+                Debug.Log("Earth spell selected!");
+            }
+            else if (firstSelected.CompareTag("Psychic"))
+            {
+                Debug.Log("Psychic spell selected!");
+            }
+        }
     }
 }

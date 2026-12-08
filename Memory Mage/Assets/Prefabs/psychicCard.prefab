@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: -4992077534215943346}
   m_Layer: 5
   m_Name: psychicCard
-  m_TagString: Untagged
+  m_TagString: Psychic
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
