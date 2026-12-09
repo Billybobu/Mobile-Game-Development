@@ -560,9 +560,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::spellManager
   enemySpawner: {fileID: 1890621133}
+  damageMultiplier: 1
   fireDamage: 5
   frostDamage: 3
+  frostTurnIncrease: 2
   acidDamage: 3
+  acidDamageMultiplier: 0.3
   earthDamage: 8
   psychicDamage: 5
 --- !u!1 &1890621131

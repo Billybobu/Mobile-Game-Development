@@ -97,7 +97,7 @@ public class cardController : MonoBehaviour
             secondSelected.GetComponent<card>().Hide();
         }
         // Reset the selected cards for the next turn
-        enemySpawner.enemy.turnCounter++; // Increment the enemy's turn counter after each card selection
+        enemySpawner.enemy.turnCounter--; // Decrement the enemy's turn counter after each match check
         firstSelected = null;
         secondSelected = null;
         isCheckingMatch = false; // Reset the flag to allow selecting cards again

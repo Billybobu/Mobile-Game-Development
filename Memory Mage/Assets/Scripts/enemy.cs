@@ -12,15 +12,16 @@ public class enemy : MonoBehaviour
     void Start()
     {
         currentHealth = maxHealth;
+        turnCounter = turnsToHit;
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (turnCounter >= turnsToHit)
+        if (turnCounter <= 0)
         {
             Attack();
-            turnCounter = 0;
+            turnCounter = turnsToHit;
         }
     }
 
