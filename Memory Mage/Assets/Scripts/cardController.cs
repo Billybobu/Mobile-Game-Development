@@ -22,6 +22,8 @@ public class cardController : MonoBehaviour
     public spellManager spellManager; // Reference to the spellManager script
     public enemySpawner enemySpawner; // Reference to the enemySpawner script
 
+    public int totalTurns;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -98,6 +100,7 @@ public class cardController : MonoBehaviour
         }
         // Reset the selected cards for the next turn
         enemySpawner.enemy.turnCounter--; // Decrement the enemy's turn counter after each match check
+        totalTurns++; // Increment the total turns counter
         if (enemySpawner.enemy.isPoisoned) 
         {
             enemySpawner.enemy.TakePoisonDamage(); // Apply poison damage if the enemy is poisoned

@@ -1,13 +1,16 @@
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 
 public class uiManager : MonoBehaviour
 {
     public playerHealth playerHealth;
     public enemySpawner enemySpawner;
+    public cardController cardController;
 
     public Slider playerHealthBar;
     public Slider enemyHealthBar;
+    public TextMeshProUGUI currentTurnCount;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -21,5 +24,6 @@ public class uiManager : MonoBehaviour
         playerHealthBar.value = playerHealth.currentHealth;
         enemyHealthBar.maxValue = enemySpawner.enemy.maxHealth;
         enemyHealthBar.value = enemySpawner.enemy.currentHealth;
+        currentTurnCount.text = (cardController.totalTurns + 1).ToString();
     }
 }
