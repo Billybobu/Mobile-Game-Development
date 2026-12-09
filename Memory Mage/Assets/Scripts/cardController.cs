@@ -98,6 +98,10 @@ public class cardController : MonoBehaviour
         }
         // Reset the selected cards for the next turn
         enemySpawner.enemy.turnCounter--; // Decrement the enemy's turn counter after each match check
+        if (enemySpawner.enemy.isPoisoned) 
+        {
+            enemySpawner.enemy.TakePoisonDamage(); // Apply poison damage if the enemy is poisoned
+        }
         firstSelected = null;
         secondSelected = null;
         isCheckingMatch = false; // Reset the flag to allow selecting cards again
@@ -117,11 +121,11 @@ public class cardController : MonoBehaviour
             } 
             else if (firstSelected.CompareTag("Heal")) 
             {
-                Debug.Log("Heal spell selected!");
+                spellManager.CastHealSpell(); // Call the CastHealSpell method in the spellManager script
             }
             else if (firstSelected.CompareTag("Poison"))
             {
-                Debug.Log("Poison spell selected!");
+                spellManager.CastPoisonSpell(); // Call the CastPoisonSpell method in the spellManager script
             }
             else if (firstSelected.CompareTag("Acid"))
             {
@@ -129,11 +133,11 @@ public class cardController : MonoBehaviour
             }
             else if (firstSelected.CompareTag("Vamp"))
             {
-                Debug.Log("Vampirism spell selected!");
+                spellManager.CastVampSpell(); // Call the CastVampSpell method in the spellManager script
             }
             else if (firstSelected.CompareTag("Shield"))
             {
-                Debug.Log("Shield spell selected!");
+                spellManager.CastShieldSpell(); // Call the CastShieldSpell method in the spellManager script
             }
             else if (firstSelected.CompareTag("Earth"))
             {

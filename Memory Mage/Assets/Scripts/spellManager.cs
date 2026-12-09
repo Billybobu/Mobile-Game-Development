@@ -13,6 +13,12 @@ public class spellManager : MonoBehaviour
     public float acidDamageMultiplier;
     public float earthDamage;
     public float psychicDamage;
+    public float vampDamage;
+    public float vampHealAmount;
+    public float shieldDamage;
+    public float poisonDamage;
+    public float poisonTurns;
+    public float healAmount;
 
     public void CastFireSpell()
     {
@@ -64,5 +70,43 @@ public class spellManager : MonoBehaviour
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Psychic spell cast! Enemy takes " + psychicDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
         }
+    }
+
+    public void CastVampSpell()
+    {
+        if (enemySpawner.enemy != null)
+        {
+            enemySpawner.enemy.currentHealth -= vampDamage * damageMultiplier;
+            float tempDamage = vampDamage * damageMultiplier;
+            damageMultiplier = 1.0f; // Reset the damage multiplier after casting
+            Debug.Log("Vampirism spell cast! Enemy takes " + tempDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
+            // Heal the player for a portion of the damage dealt
+            float healAmount = tempDamage * vampHealAmount;
+            Debug.Log("Player heals for " + healAmount + " health.");
+        }
+    }
+
+    public void CastShieldSpell()
+    {
+        if (enemySpawner.enemy != null)
+        {
+            Debug.Log("Shield spell cast! Player takes no damage this turn.");
+        }
+    }
+
+    public void CastPoisonSpell()
+    {
+        if (enemySpawner.enemy != null)
+        {
+            enemySpawner.enemy.isPoisoned = true;
+            enemySpawner.enemy.poisonDamage = poisonDamage;
+            enemySpawner.enemy.poisonTurns = poisonTurns;
+            Debug.Log("Poison spell cast! Enemy is poisoned for " + poisonTurns + " turns, taking " + poisonDamage + " damage per turn.");
+        }
+    }
+
+    public void CastHealSpell()
+    {
+        Debug.Log("Heal spell cast! Player heals for " + healAmount + " health.");
     }
 }
