@@ -11,6 +11,7 @@ public class uiManager : MonoBehaviour
     public Slider playerHealthBar;
     public Slider enemyHealthBar;
     public TextMeshProUGUI currentTurnCount;
+    public TextMeshProUGUI nextAttackCount;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -25,5 +26,6 @@ public class uiManager : MonoBehaviour
         enemyHealthBar.maxValue = enemySpawner.enemy.maxHealth;
         enemyHealthBar.value = enemySpawner.enemy.currentHealth;
         currentTurnCount.text = (cardController.totalTurns + 1).ToString();
+        nextAttackCount.text = enemySpawner.enemy.turnCounter.ToString();
     }
 }
