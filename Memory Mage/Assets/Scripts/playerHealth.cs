@@ -18,6 +18,10 @@ public class playerHealth : MonoBehaviour
         {
             Die();
         }
+        if (currentHealth > maxHealth)
+        {
+            currentHealth = maxHealth;
+        }
     }
 
     void Die()

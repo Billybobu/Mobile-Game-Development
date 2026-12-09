@@ -3,6 +3,7 @@ using UnityEngine;
 public class spellManager : MonoBehaviour
 {
     public enemySpawner enemySpawner;
+    public playerHealth playerHealth;
 
     public float damageMultiplier = 1.0f; // Default damage multiplier
 
@@ -81,8 +82,9 @@ public class spellManager : MonoBehaviour
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Vampirism spell cast! Enemy takes " + tempDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
             // Heal the player for a portion of the damage dealt
-            float healAmount = tempDamage * vampHealAmount;
-            Debug.Log("Player heals for " + healAmount + " health.");
+            float heal = tempDamage * vampHealAmount;
+            playerHealth.currentHealth += heal;
+            Debug.Log("Player heals for " + heal + " health.");
         }
     }
 
@@ -107,6 +109,7 @@ public class spellManager : MonoBehaviour
 
     public void CastHealSpell()
     {
+        playerHealth.currentHealth += healAmount;
         Debug.Log("Heal spell cast! Player heals for " + healAmount + " health.");
     }
 }
