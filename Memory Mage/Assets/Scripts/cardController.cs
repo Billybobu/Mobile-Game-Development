@@ -109,12 +109,11 @@ public class cardController : MonoBehaviour
         {
             if (firstSelected.CompareTag("Fire")) 
             {
-                Debug.Log("Fire spell selected!");
                 spellManager.CastFireSpell(); // Call the CastFireSpell method in the spellManager script
             } 
             else if (firstSelected.CompareTag("Frost")) 
             {
-                Debug.Log("Frost spell selected!");
+                spellManager.CastFrostSpell(); // Call the CastFrostSpell method in the spellManager script
             } 
             else if (firstSelected.CompareTag("Heal")) 
             {
@@ -126,7 +125,7 @@ public class cardController : MonoBehaviour
             }
             else if (firstSelected.CompareTag("Acid"))
             {
-                Debug.Log("Acid spell selected!");
+                spellManager.CastAcidSpell(); // Call the CastAcidSpell method in the spellManager script
             }
             else if (firstSelected.CompareTag("Vamp"))
             {
@@ -138,11 +137,11 @@ public class cardController : MonoBehaviour
             }
             else if (firstSelected.CompareTag("Earth"))
             {
-                Debug.Log("Earth spell selected!");
+                spellManager.CastEarthSpell(); // Call the CastEarthSpell method in the spellManager script
             }
             else if (firstSelected.CompareTag("Psychic"))
             {
-                Debug.Log("Psychic spell selected!");
+                spellManager.CastPsychicSpell(); // Call the CastPsychicSpell method in the spellManager script
             }
         }
     }
