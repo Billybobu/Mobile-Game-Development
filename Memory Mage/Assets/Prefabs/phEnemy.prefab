@@ -108,3 +108,7 @@ MonoBehaviour:
   currentHealth: 0
   damage: 5
   turnsToHit: 3
+  turnCounter: 3
+  isPoisoned: 0
+  poisonDamage: 0
+  poisonTurns: 0

@@ -15,7 +15,6 @@ public class enemy : MonoBehaviour
     void Start()
     {
         currentHealth = maxHealth;
-        turnCounter = turnsToHit;
     }
 
     // Update is called once per frame
