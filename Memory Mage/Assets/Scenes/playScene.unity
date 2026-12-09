@@ -1683,6 +1683,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::scoreManager
   cardController: {fileID: 431883926}
   score: 0
+  enemyKillScore: 0
 --- !u!1 &1888421681
 GameObject:
   m_ObjectHideFlags: 0
@@ -1806,6 +1807,7 @@ MonoBehaviour:
   - {fileID: 6123206903154015976, guid: 0d92e43cd9dcbcb4d93b4d0cf88e11d0, type: 3}
   enemy: {fileID: 0}
   playerHealth: {fileID: 1818595827}
+  scoreManager: {fileID: 1818595828}
 --- !u!1 &1964349664
 GameObject:
   m_ObjectHideFlags: 0

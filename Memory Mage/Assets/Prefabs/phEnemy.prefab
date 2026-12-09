@@ -112,3 +112,4 @@ MonoBehaviour:
   isPoisoned: 0
   poisonDamage: 0
   poisonTurns: 0
+  killScore: 300

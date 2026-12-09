@@ -6,6 +6,7 @@ public class enemySpawner : MonoBehaviour
 
     public enemy enemy;
     public playerHealth playerHealth;
+    public scoreManager scoreManager;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -38,6 +39,7 @@ public class enemySpawner : MonoBehaviour
     {
         if (enemy != null)
         {
+            scoreManager.enemyKillScore += enemy.killScore;
             enemy.Die();
             enemy = null;
             SpawnEnemy();
