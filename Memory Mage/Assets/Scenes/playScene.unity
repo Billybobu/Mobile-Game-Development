@@ -239,6 +239,8 @@ MonoBehaviour:
   - {fileID: 1052045157606509184, guid: 40de10f84fc84a5428a5b28c00e65a37, type: 3}
   gridTransform: {fileID: 20602140}
   isCheckingMatch: 0
+  spellManager: {fileID: 1818595826}
+  enemySpawner: {fileID: 1890621133}
 --- !u!1 &491527348
 GameObject:
   m_ObjectHideFlags: 0
@@ -513,6 +515,65 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1818595824
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1818595825}
+  - component: {fileID: 1818595826}
+  m_Layer: 0
+  m_Name: playerManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1818595825
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1818595824}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1818595826
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1818595824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8309aef13300cca4ba727d1043963071, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::spellManager
+  enemySpawner: {fileID: 1890621133}
+  damageMultiplier: 1
+  fireDamage: 5
+  frostDamage: 3
+  frostTurnIncrease: 2
+  acidDamage: 3
+  acidDamageMultiplier: 0.3
+  earthDamage: 8
+  psychicDamage: 5
+  vampDamage: 5
+  vampHealAmount: 0.5
+  shieldDamage: 3
+  poisonDamage: 2
+  poisonTurns: 5
+  healAmount: 5
 --- !u!1 &1890621131
 GameObject:
   m_ObjectHideFlags: 0
@@ -568,3 +629,4 @@ SceneRoots:
   - {fileID: 491527352}
   - {fileID: 1115257366}
   - {fileID: 1890621132}
+  - {fileID: 1818595825}
