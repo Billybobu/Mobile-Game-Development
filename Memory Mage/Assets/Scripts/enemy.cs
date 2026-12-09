@@ -21,17 +21,7 @@ public class enemy : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (turnCounter <= 0)
-        {
-            Attack();
-            turnCounter = turnsToHit;
-        }
-    }
-
-    void Attack() 
-    {
-        float tempDamage = Random.Range(damage - 2, damage + 3);
-        Debug.Log("Enemy attacks for " + tempDamage + " damage!");
+        
     }
 
     public void Die()
