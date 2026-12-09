@@ -19,6 +19,9 @@ public class cardController : MonoBehaviour
 
     int matchCount = 0; // Counter to keep track of the number of matches found
 
+    public spellManager spellManager; // Reference to the spellManager script
+    public enemySpawner enemySpawner; // Reference to the enemySpawner script
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -94,6 +97,7 @@ public class cardController : MonoBehaviour
             secondSelected.GetComponent<card>().Hide();
         }
         // Reset the selected cards for the next turn
+        enemySpawner.enemy.turnCounter++; // Increment the enemy's turn counter after each card selection
         firstSelected = null;
         secondSelected = null;
         isCheckingMatch = false; // Reset the flag to allow selecting cards again
@@ -106,6 +110,7 @@ public class cardController : MonoBehaviour
             if (firstSelected.CompareTag("Fire")) 
             {
                 Debug.Log("Fire spell selected!");
+                spellManager.CastFireSpell(); // Call the CastFireSpell method in the spellManager script
             } 
             else if (firstSelected.CompareTag("Frost")) 
             {

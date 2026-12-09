@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class enemy : MonoBehaviour
 {
-    public int maxHealth;
-    public int currentHealth;
-    public int damage;
+    public float maxHealth;
+    public float currentHealth;
+    public float damage;
     public int turnsToHit;
-    int turnCounter;
+    public int turnCounter;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -26,7 +26,7 @@ public class enemy : MonoBehaviour
 
     void Attack() 
     {
-        int tempDamage = Random.Range(damage - 2, damage + 3);
+        float tempDamage = Random.Range(damage - 2, damage + 3);
         Debug.Log("Enemy attacks for " + tempDamage + " damage!");
     }
 
