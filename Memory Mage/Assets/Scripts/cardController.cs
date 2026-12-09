@@ -23,6 +23,7 @@ public class cardController : MonoBehaviour
     public enemySpawner enemySpawner; // Reference to the enemySpawner script
 
     public int totalTurns;
+    public int totalMatches;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -84,6 +85,7 @@ public class cardController : MonoBehaviour
         if (firstSelected.GetComponent<card>().iconSprite == secondSelected.GetComponent<card>().iconSprite)
         {
             matchCount++; // Increment the match count
+            totalMatches++; // Increment the total matches counter
             SpellTypeCheck(); // Call the SpellTypeCheck method to check the type of the matched spell
             if (matchCount >= 6) 
             {

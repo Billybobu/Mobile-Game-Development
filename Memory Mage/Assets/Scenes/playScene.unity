@@ -490,6 +490,7 @@ MonoBehaviour:
   spellManager: {fileID: 1818595826}
   enemySpawner: {fileID: 1890621133}
   totalTurns: 0
+  totalMatches: 0
 --- !u!1 &491527348
 GameObject:
   m_ObjectHideFlags: 0
@@ -1461,6 +1462,7 @@ GameObject:
   - component: {fileID: 1818595825}
   - component: {fileID: 1818595826}
   - component: {fileID: 1818595827}
+  - component: {fileID: 1818595828}
   m_Layer: 0
   m_Name: playerManager
   m_TagString: Untagged
@@ -1525,6 +1527,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::playerHealth
   maxHealth: 100
   currentHealth: 0
+--- !u!114 &1818595828
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1818595824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a801f7a64304f245b50a9a8edfa9194, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::scoreManager
+  cardController: {fileID: 431883926}
+  score: 0
 --- !u!1 &1888421681
 GameObject:
   m_ObjectHideFlags: 0
