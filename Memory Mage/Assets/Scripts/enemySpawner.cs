@@ -5,6 +5,7 @@ public class enemySpawner : MonoBehaviour
     [SerializeField] GameObject[] enemyPrefabs;
 
     public enemy enemy;
+    public playerHealth playerHealth;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -18,6 +19,11 @@ public class enemySpawner : MonoBehaviour
         if (enemy.currentHealth <= 0)
         {
             KillEnemy();
+        }
+        if (enemy.turnCounter <= 0)
+        {
+            AttackPlayer();
+            enemy.turnCounter = enemy.turnsToHit;
         }
     }
 
@@ -35,6 +41,15 @@ public class enemySpawner : MonoBehaviour
             enemy.Die();
             enemy = null;
             SpawnEnemy();
+        }
+    }
+
+    void AttackPlayer()
+    {
+        if (enemy != null)
+        {
+            playerHealth.currentHealth -= enemy.damage;
+            Debug.Log("Player takes " + enemy.damage + " damage! Player health: " + playerHealth.currentHealth);
         }
     }
 }
