@@ -7,6 +7,8 @@ public class playerHealth : MonoBehaviour
 
     public float maxHealth = 100f;
     public float currentHealth;
+    public bool shieldActive = false;
+    public float shieldDamage;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

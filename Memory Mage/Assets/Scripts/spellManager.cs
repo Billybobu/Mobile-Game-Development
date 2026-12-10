@@ -92,6 +92,8 @@ public class spellManager : MonoBehaviour
     {
         if (enemySpawner.enemy != null)
         {
+            playerHealth.shieldActive = true;
+            playerHealth.shieldDamage += shieldDamage;
             Debug.Log("Shield spell cast! Player takes no damage this turn.");
         }
     }
