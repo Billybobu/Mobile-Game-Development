@@ -106,7 +106,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::enemy
   maxHealth: 50
   currentHealth: 50
-  damage: 15
+  damage: 20
   turnsToHit: 4
   turnCounter: 4
   isPoisoned: 0
