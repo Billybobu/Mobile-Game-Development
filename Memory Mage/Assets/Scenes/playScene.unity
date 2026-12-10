@@ -1710,19 +1710,19 @@ MonoBehaviour:
   enemySpawner: {fileID: 1890621133}
   playerHealth: {fileID: 1818595827}
   damageMultiplier: 1
-  fireDamage: 5
-  frostDamage: 3
+  fireDamage: 20
+  frostDamage: 10
   frostTurnIncrease: 2
-  acidDamage: 3
+  acidDamage: 10
   acidDamageMultiplier: 0.3
-  earthDamage: 8
-  psychicDamage: 5
-  vampDamage: 5
+  earthDamage: 30
+  psychicDamage: 15
+  vampDamage: 20
   vampHealAmount: 0.5
-  shieldDamage: 3
-  poisonDamage: 2
+  shieldDamage: 15
+  poisonDamage: 5
   poisonTurns: 5
-  healAmount: 5
+  healAmount: 25
 --- !u!114 &1818595827
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1875,6 +1875,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::enemySpawner
   enemyPrefabs:
   - {fileID: 6123206903154015976, guid: 0d92e43cd9dcbcb4d93b4d0cf88e11d0, type: 3}
+  - {fileID: 6123206903154015976, guid: ab7756976ef8ee54f9e92ca4fe90f04a, type: 3}
+  - {fileID: 6123206903154015976, guid: 10398c850a7e53c4bbba83dfe15e5423, type: 3}
   enemy: {fileID: 0}
   playerHealth: {fileID: 1818595827}
   scoreManager: {fileID: 1818595828}
