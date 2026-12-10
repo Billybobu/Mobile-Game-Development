@@ -1,0 +1,34 @@
+using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
+
+public class uiManager : MonoBehaviour
+{
+    public playerHealth playerHealth;
+    public enemySpawner enemySpawner;
+    public cardController cardController;
+    public scoreManager scoreManager;
+
+    public Slider playerHealthBar;
+    public Slider enemyHealthBar;
+    public TextMeshProUGUI currentTurnCount;
+    public TextMeshProUGUI nextAttackCount;
+    public TextMeshProUGUI scoreText;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        playerHealthBar.value = playerHealth.currentHealth;
+        enemyHealthBar.maxValue = enemySpawner.enemy.maxHealth;
+        enemyHealthBar.value = enemySpawner.enemy.currentHealth;
+        currentTurnCount.text = (cardController.totalTurns + 1).ToString();
+        nextAttackCount.text = enemySpawner.enemy.turnCounter.ToString();
+        scoreText.text = "Score: " + scoreManager.score;
+    }
+}

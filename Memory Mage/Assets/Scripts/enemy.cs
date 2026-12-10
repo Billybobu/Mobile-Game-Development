@@ -10,6 +10,7 @@ public class enemy : MonoBehaviour
     public bool isPoisoned;
     public float poisonDamage;
     public float poisonTurns;
+    public int killScore;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

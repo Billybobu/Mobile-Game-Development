@@ -22,6 +22,9 @@ public class cardController : MonoBehaviour
     public spellManager spellManager; // Reference to the spellManager script
     public enemySpawner enemySpawner; // Reference to the enemySpawner script
 
+    public int totalTurns;
+    public int totalMatches;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -82,6 +85,7 @@ public class cardController : MonoBehaviour
         if (firstSelected.GetComponent<card>().iconSprite == secondSelected.GetComponent<card>().iconSprite)
         {
             matchCount++; // Increment the match count
+            totalMatches++; // Increment the total matches counter
             SpellTypeCheck(); // Call the SpellTypeCheck method to check the type of the matched spell
             if (matchCount >= 6) 
             {
@@ -98,6 +102,7 @@ public class cardController : MonoBehaviour
         }
         // Reset the selected cards for the next turn
         enemySpawner.enemy.turnCounter--; // Decrement the enemy's turn counter after each match check
+        totalTurns++; // Increment the total turns counter
         if (enemySpawner.enemy.isPoisoned) 
         {
             enemySpawner.enemy.TakePoisonDamage(); // Apply poison damage if the enemy is poisoned
