@@ -104,12 +104,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fca2e23bf7a0fcf4fa5d232b50d67694, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::enemy
-  maxHealth: 10
+  maxHealth: 50
   currentHealth: 0
-  damage: 5
-  turnsToHit: 3
-  turnCounter: 3
+  damage: 15
+  turnsToHit: 4
+  turnCounter: 4
   isPoisoned: 0
   poisonDamage: 0
   poisonTurns: 0
-  killScore: 300
+  killScore: 400
