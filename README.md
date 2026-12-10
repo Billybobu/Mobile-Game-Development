@@ -1,9 +1,9 @@
 # Mobile-Game-Development
 
 ## Installation Guide
-- Download apk file from link on an Android mobile device
+- Download apk file from release on an Android mobile device
 - Open apk file on your Android device
-- It should ask you to install the game, press yes
+- It should ask you to install the game, press install
 - Once installed run the game
 
 ## References
