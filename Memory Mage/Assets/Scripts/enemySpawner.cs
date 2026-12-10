@@ -50,8 +50,18 @@ public class enemySpawner : MonoBehaviour
     {
         if (enemy != null)
         {
-            playerHealth.currentHealth -= enemy.damage;
-            Debug.Log("Player takes " + enemy.damage + " damage! Player health: " + playerHealth.currentHealth);
+            if (playerHealth.shieldActive)
+            {
+                enemy.currentHealth -= playerHealth.shieldDamage;
+                Debug.Log("Player's shield breaks and deals " + playerHealth.shieldDamage + ". Enemy Health: " + enemy.currentHealth);
+                playerHealth.shieldActive = false;
+                playerHealth.shieldDamage = 0f;
+            }
+            else
+            {
+                playerHealth.currentHealth -= enemy.damage;
+                Debug.Log("Player takes " + enemy.damage + " damage! Player health: " + playerHealth.currentHealth);
+            }
         }
     }
 }
