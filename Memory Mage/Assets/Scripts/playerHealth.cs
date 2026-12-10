@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class playerHealth : MonoBehaviour
 {
+    public scoreManager scoreManager;
+    public sceneManager sceneManager;
+
     public float maxHealth = 100f;
     public float currentHealth;
 
@@ -26,7 +29,7 @@ public class playerHealth : MonoBehaviour
 
     void Die()
     {
-        // Handle player death (e.g., reload scene, show game over screen, etc.)
-        Debug.Log("Player has died.");
+        PlayerPrefs.SetInt("FinalScore", scoreManager.score);
+        sceneManager.LoadGameOverScene();
     }
 }
