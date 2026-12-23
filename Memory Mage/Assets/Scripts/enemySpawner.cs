@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class enemySpawner : MonoBehaviour
 {
@@ -23,7 +24,7 @@ public class enemySpawner : MonoBehaviour
         }
         if (enemy.turnCounter <= 0)
         {
-            AttackPlayer();
+            StartCoroutine(Attack());
             enemy.turnCounter = enemy.turnsToHit;
         }
     }
@@ -46,22 +47,21 @@ public class enemySpawner : MonoBehaviour
         }
     }
 
-    void AttackPlayer()
+    IEnumerator Attack() 
     {
-        if (enemy != null)
+        enemy.StartAttack();
+        yield return new WaitForSeconds(0.8f); // Wait for 0.8 seconds before applying damage
+        if (playerHealth.shieldActive)
         {
-            if (playerHealth.shieldActive)
-            {
-                enemy.currentHealth -= playerHealth.shieldDamage;
-                Debug.Log("Player's shield breaks and deals " + playerHealth.shieldDamage + ". Enemy Health: " + enemy.currentHealth);
-                playerHealth.shieldActive = false;
-                playerHealth.shieldDamage = 0f;
-            }
-            else
-            {
-                playerHealth.currentHealth -= enemy.damage;
-                Debug.Log("Player takes " + enemy.damage + " damage! Player health: " + playerHealth.currentHealth);
-            }
+            enemy.currentHealth -= playerHealth.shieldDamage;
+            Debug.Log("Player's shield breaks and deals " + playerHealth.shieldDamage + ". Enemy Health: " + enemy.currentHealth);
+            playerHealth.shieldActive = false;
+            playerHealth.shieldDamage = 0f;
+        }
+        else
+        {
+            playerHealth.currentHealth -= enemy.damage;
+            Debug.Log("Player takes " + enemy.damage + " damage! Player health: " + playerHealth.currentHealth);
         }
     }
 }
