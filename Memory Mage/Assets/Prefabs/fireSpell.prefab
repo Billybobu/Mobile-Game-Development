@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3094820690866938971}
   - component: {fileID: 61119433218440653}
   - component: {fileID: 5404991184811328031}
+  - component: {fileID: 3189959681379683102}
   m_Layer: 0
   m_Name: fireSpell
   m_TagString: Untagged
@@ -114,3 +115,16 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &3189959681379683102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7179359882600029567}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 552a22bdf24f48b43a3172e0ed039d96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::destroyAfterAnimation
+  anim: {fileID: 5404991184811328031}

@@ -2,15 +2,11 @@ using UnityEngine;
 
 public class destroyAfterAnimation : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public Animator anim;
 
-    // Update is called once per frame
-    void Update()
+    void Awake() 
     {
-        
+        float animLength = anim.GetCurrentAnimatorStateInfo(0).length;
+        Destroy(gameObject, animLength);
     }
 }
