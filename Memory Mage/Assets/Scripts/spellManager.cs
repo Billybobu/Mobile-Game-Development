@@ -19,6 +19,7 @@ public class spellManager : MonoBehaviour
     public float psychicDamage;
     public float vampDamage;
     public float vampHealAmount;
+    public GameObject vampSpell;
     public float shieldDamage;
     public float poisonDamage;
     public float poisonTurns;
@@ -92,8 +93,15 @@ public class spellManager : MonoBehaviour
 
     public void CastVampSpell()
     {
+        StartCoroutine(VampSpell());
+    }
+
+    IEnumerator VampSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(vampSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= vampDamage * damageMultiplier;
             float tempDamage = vampDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
