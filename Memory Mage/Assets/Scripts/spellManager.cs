@@ -12,6 +12,7 @@ public class spellManager : MonoBehaviour
     public GameObject fireSpell;
     public float frostDamage;
     public int frostTurnIncrease;
+    public GameObject frostSpell;
     public float acidDamage;
     public float acidDamageMultiplier;
     public float earthDamage;
@@ -42,8 +43,15 @@ public class spellManager : MonoBehaviour
 
     public void CastFrostSpell()
     {
+        StartCoroutine(FrostSpell());
+    }
+
+    IEnumerator FrostSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(frostSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= frostDamage * damageMultiplier;
             enemySpawner.enemy.turnCounter += frostTurnIncrease; // Increase the enemy's turn counter by the specified amount
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting

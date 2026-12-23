@@ -1987,6 +1987,7 @@ MonoBehaviour:
   fireSpell: {fileID: 7179359882600029567, guid: 9a0f64297f50af84f9173819ce77e50d, type: 3}
   frostDamage: 10
   frostTurnIncrease: 2
+  frostSpell: {fileID: 8366489719293239694, guid: 34c3948fedddafc458f70bb2a624f254, type: 3}
   acidDamage: 10
   acidDamageMultiplier: 0.3
   earthDamage: 30
