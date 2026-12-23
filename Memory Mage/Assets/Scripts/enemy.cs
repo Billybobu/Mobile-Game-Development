@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class enemy : MonoBehaviour
 {
+    public Animator anim;
+
     public float maxHealth;
     public float currentHealth;
     public float damage;
@@ -40,5 +42,15 @@ public class enemy : MonoBehaviour
             isPoisoned = false;
             Debug.Log("Enemy is no longer poisoned.");
         }
+    }
+
+    public void StartAttack() 
+    {
+        anim.SetBool("isAttacking", true);
+    }
+
+    public void FinishAttack() 
+    {
+        anim.SetBool("isAttacking", false);
     }
 }
