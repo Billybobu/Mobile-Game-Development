@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class spellManager : MonoBehaviour
 {
@@ -8,6 +9,7 @@ public class spellManager : MonoBehaviour
     public float damageMultiplier = 1.0f; // Default damage multiplier
 
     public float fireDamage;
+    public GameObject fireSpell;
     public float frostDamage;
     public int frostTurnIncrease;
     public float acidDamage;
@@ -23,8 +25,15 @@ public class spellManager : MonoBehaviour
 
     public void CastFireSpell()
     {
+        StartCoroutine(FireSpell());
+    }
+
+    IEnumerator FireSpell()
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(fireSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= fireDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Fire spell cast! Enemy takes " + fireDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);

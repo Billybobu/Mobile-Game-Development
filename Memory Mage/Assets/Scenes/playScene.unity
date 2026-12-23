@@ -1984,6 +1984,7 @@ MonoBehaviour:
   playerHealth: {fileID: 1818595827}
   damageMultiplier: 1
   fireDamage: 20
+  fireSpell: {fileID: 7179359882600029567, guid: 9a0f64297f50af84f9173819ce77e50d, type: 3}
   frostDamage: 10
   frostTurnIncrease: 2
   acidDamage: 10
