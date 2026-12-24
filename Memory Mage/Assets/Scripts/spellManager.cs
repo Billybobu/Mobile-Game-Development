@@ -17,6 +17,7 @@ public class spellManager : MonoBehaviour
     public float acidDamageMultiplier;
     public float earthDamage;
     public float psychicDamage;
+    public GameObject psychicSpell;
     public float vampDamage;
     public float vampHealAmount;
     public GameObject vampSpell;
@@ -83,8 +84,15 @@ public class spellManager : MonoBehaviour
 
     public void CastPsychicSpell()
     {
+        StartCoroutine(PsychicSpell());
+    }
+
+    IEnumerator PsychicSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(psychicSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= psychicDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Psychic spell cast! Enemy takes " + psychicDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);

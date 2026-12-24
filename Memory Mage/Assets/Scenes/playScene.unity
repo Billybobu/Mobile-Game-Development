@@ -1992,6 +1992,7 @@ MonoBehaviour:
   acidDamageMultiplier: 0.3
   earthDamage: 30
   psychicDamage: 15
+  psychicSpell: {fileID: 8155785298473814637, guid: d0411a109989e67469fb98f5add6dd21, type: 3}
   vampDamage: 20
   vampHealAmount: 0.5
   vampSpell: {fileID: 6823350926016435878, guid: 85781b307c964a44ca4a0e61b553bd39, type: 3}
