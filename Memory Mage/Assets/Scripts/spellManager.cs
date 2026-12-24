@@ -26,6 +26,7 @@ public class spellManager : MonoBehaviour
     public GameObject shieldSpell;
     public float poisonDamage;
     public float poisonTurns;
+    public GameObject poisonSpell;
     public float healAmount;
 
     public void CastFireSpell()
@@ -149,8 +150,15 @@ public class spellManager : MonoBehaviour
 
     public void CastPoisonSpell()
     {
+        StartCoroutine(PoisonSpell());
+    }
+
+    IEnumerator PoisonSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(poisonSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.isPoisoned = true;
             enemySpawner.enemy.poisonDamage = poisonDamage;
             enemySpawner.enemy.poisonTurns = poisonTurns;

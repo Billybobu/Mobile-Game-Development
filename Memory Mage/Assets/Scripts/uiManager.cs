@@ -38,5 +38,13 @@ public class uiManager : MonoBehaviour
         {
             playerHealthBar.fillRect.GetComponent<Image>().color = Color.green; // Change color back to green when shield is not active
         }
+        if (enemySpawner.enemy.isPoisoned)
+        {
+            enemyHealthBar.fillRect.GetComponent<Image>().color = Color.magenta; // Change color to magenta when enemy is poisoned
+        }
+        else
+        {
+            enemyHealthBar.fillRect.GetComponent<Image>().color = Color.red; // Change color back to red when enemy is not poisoned
+        }
     }
 }
