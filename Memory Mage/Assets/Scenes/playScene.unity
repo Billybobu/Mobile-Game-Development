@@ -1998,6 +1998,7 @@ MonoBehaviour:
   vampHealAmount: 0.5
   vampSpell: {fileID: 6823350926016435878, guid: 85781b307c964a44ca4a0e61b553bd39, type: 3}
   shieldDamage: 15
+  shieldSpell: {fileID: 8188044954563644927, guid: b5fd8bdb2b13d6c4e8a5c2e428026663, type: 3}
   poisonDamage: 5
   poisonTurns: 5
   healAmount: 25

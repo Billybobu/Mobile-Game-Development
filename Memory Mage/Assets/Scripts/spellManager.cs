@@ -23,6 +23,7 @@ public class spellManager : MonoBehaviour
     public float vampHealAmount;
     public GameObject vampSpell;
     public float shieldDamage;
+    public GameObject shieldSpell;
     public float poisonDamage;
     public float poisonTurns;
     public float healAmount;
@@ -131,8 +132,15 @@ public class spellManager : MonoBehaviour
 
     public void CastShieldSpell()
     {
+        StartCoroutine(ShieldSpell());
+    }
+
+    IEnumerator ShieldSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(shieldSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             playerHealth.shieldActive = true;
             playerHealth.shieldDamage += shieldDamage;
             Debug.Log("Shield spell cast! Player takes no damage this turn.");

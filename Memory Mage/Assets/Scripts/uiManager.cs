@@ -30,5 +30,13 @@ public class uiManager : MonoBehaviour
         currentTurnCount.text = (cardController.totalTurns + 1).ToString();
         nextAttackCount.text = enemySpawner.enemy.turnCounter.ToString();
         scoreText.text = "Score: " + scoreManager.score;
+        if (playerHealth.shieldActive)
+        {
+            playerHealthBar.fillRect.GetComponent<Image>().color = Color.cyan; // Change color to cyan when shield is active
+        }
+        else
+        {
+            playerHealthBar.fillRect.GetComponent<Image>().color = Color.green; // Change color back to green when shield is not active
+        }
     }
 }
