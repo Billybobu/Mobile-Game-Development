@@ -1990,6 +1990,7 @@ MonoBehaviour:
   frostSpell: {fileID: 8366489719293239694, guid: 34c3948fedddafc458f70bb2a624f254, type: 3}
   acidDamage: 10
   acidDamageMultiplier: 0.3
+  acidSpell: {fileID: 7207540116156742320, guid: 075c2c30d2bb0ea4ab7a4e8aa9895798, type: 3}
   earthDamage: 30
   psychicDamage: 15
   psychicSpell: {fileID: 8155785298473814637, guid: d0411a109989e67469fb98f5add6dd21, type: 3}

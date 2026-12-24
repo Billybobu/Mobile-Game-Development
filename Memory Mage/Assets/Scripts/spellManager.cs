@@ -15,6 +15,7 @@ public class spellManager : MonoBehaviour
     public GameObject frostSpell;
     public float acidDamage;
     public float acidDamageMultiplier;
+    public GameObject acidSpell;
     public float earthDamage;
     public float psychicDamage;
     public GameObject psychicSpell;
@@ -63,8 +64,15 @@ public class spellManager : MonoBehaviour
 
     public void CastAcidSpell()
     {
+        StartCoroutine(AcidSpell());
+    }
+
+    IEnumerator AcidSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(acidSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= acidDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             damageMultiplier += acidDamageMultiplier; // Increase the damage multiplier by the specified amount
