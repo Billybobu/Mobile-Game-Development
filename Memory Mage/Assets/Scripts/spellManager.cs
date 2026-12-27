@@ -17,6 +17,7 @@ public class spellManager : MonoBehaviour
     public float acidDamageMultiplier;
     public GameObject acidSpell;
     public float earthDamage;
+    public GameObject earthSpell;
     public float psychicDamage;
     public GameObject psychicSpell;
     public float vampDamage;
@@ -84,8 +85,15 @@ public class spellManager : MonoBehaviour
 
     public void CastEarthSpell()
     {
+        StartCoroutine(EarthSpell());
+    }
+
+    IEnumerator EarthSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(earthSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= earthDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Earth spell cast! Enemy takes " + earthDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
