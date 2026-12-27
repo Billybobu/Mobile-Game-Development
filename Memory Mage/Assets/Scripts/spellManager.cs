@@ -29,6 +29,7 @@ public class spellManager : MonoBehaviour
     public float poisonTurns;
     public GameObject poisonSpell;
     public float healAmount;
+    public GameObject healSpell;
 
     public void CastFireSpell()
     {
@@ -176,6 +177,13 @@ public class spellManager : MonoBehaviour
 
     public void CastHealSpell()
     {
+        StartCoroutine(HealSpell());
+    }
+
+    IEnumerator HealSpell() 
+    {
+        Instantiate(healSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+        yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying heal
         playerHealth.currentHealth += healAmount;
         Debug.Log("Heal spell cast! Player heals for " + healAmount + " health.");
     }

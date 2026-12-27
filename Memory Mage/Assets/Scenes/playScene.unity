@@ -2004,6 +2004,7 @@ MonoBehaviour:
   poisonTurns: 5
   poisonSpell: {fileID: 7987676426403264352, guid: 375df7f99ed32ad4b8d6da0b2118485b, type: 3}
   healAmount: 25
+  healSpell: {fileID: 711725800985546179, guid: dcfcf41a88e3a7143afdee4cca7a0e5f, type: 3}
 --- !u!114 &1818595827
 MonoBehaviour:
   m_ObjectHideFlags: 0

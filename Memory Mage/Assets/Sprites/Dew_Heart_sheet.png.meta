@@ -1,0 +1,844 @@
+fileFormatVersion: 2
+guid: a84cfd76f200ab34282f97ece7b6c5ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5810506415367739412
+    second: Dew_Heart_sheet_0
+  - first:
+      213: 4322427068943532092
+    second: Dew_Heart_sheet_1
+  - first:
+      213: 9051674923267970732
+    second: Dew_Heart_sheet_2
+  - first:
+      213: -1138381152219253841
+    second: Dew_Heart_sheet_3
+  - first:
+      213: -4194708386116554002
+    second: Dew_Heart_sheet_4
+  - first:
+      213: -6008895148396686048
+    second: Dew_Heart_sheet_5
+  - first:
+      213: -7487509702272495128
+    second: Dew_Heart_sheet_6
+  - first:
+      213: 5572647231230033333
+    second: Dew_Heart_sheet_7
+  - first:
+      213: 1935124650303273445
+    second: Dew_Heart_sheet_8
+  - first:
+      213: -4379150944836596899
+    second: Dew_Heart_sheet_9
+  - first:
+      213: -2653964588938290710
+    second: Dew_Heart_sheet_10
+  - first:
+      213: 6188931663074245789
+    second: Dew_Heart_sheet_11
+  - first:
+      213: -222129004825451501
+    second: Dew_Heart_sheet_12
+  - first:
+      213: -6795743976294206382
+    second: Dew_Heart_sheet_13
+  - first:
+      213: 4491906939859998168
+    second: Dew_Heart_sheet_14
+  - first:
+      213: -8745471308154266423
+    second: Dew_Heart_sheet_15
+  - first:
+      213: -1358128486451853141
+    second: Dew_Heart_sheet_16
+  - first:
+      213: 8680877308343766087
+    second: Dew_Heart_sheet_17
+  - first:
+      213: -7177268599015053791
+    second: Dew_Heart_sheet_18
+  - first:
+      213: -9201270083512319824
+    second: Dew_Heart_sheet_19
+  - first:
+      213: -3618798047481659830
+    second: Dew_Heart_sheet_20
+  - first:
+      213: 7278870320086467975
+    second: Dew_Heart_sheet_21
+  - first:
+      213: -2677402330400788197
+    second: Dew_Heart_sheet_22
+  - first:
+      213: 6851108733939632532
+    second: Dew_Heart_sheet_23
+  - first:
+      213: -4769914395385283294
+    second: Dew_Heart_sheet_24
+  - first:
+      213: -1468283777424557580
+    second: Dew_Heart_sheet_25
+  - first:
+      213: 5433706367804484148
+    second: Dew_Heart_sheet_26
+  - first:
+      213: 6432172613789946415
+    second: Dew_Heart_sheet_27
+  - first:
+      213: -714159211890682807
+    second: Dew_Heart_sheet_28
+  - first:
+      213: -3240340157775283659
+    second: Dew_Heart_sheet_29
+  - first:
+      213: -7692163871338271194
+    second: Dew_Heart_sheet_30
+  - first:
+      213: -2275317845298368097
+    second: Dew_Heart_sheet_31
+  - first:
+      213: 8704036635367415874
+    second: Dew_Heart_sheet_32
+  - first:
+      213: 7015861965994194215
+    second: Dew_Heart_sheet_33
+  - first:
+      213: -5490127217331130652
+    second: Dew_Heart_sheet_34
+  - first:
+      213: -5378200560056451251
+    second: Dew_Heart_sheet_35
+  - first:
+      213: 8587052373078879531
+    second: Dew_Heart_sheet_36
+  - first:
+      213: -927458311980141264
+    second: Dew_Heart_sheet_37
+  - first:
+      213: 8331104793274121131
+    second: Dew_Heart_sheet_38
+  - first:
+      213: 4409550075922825490
+    second: Dew_Heart_sheet_39
+  - first:
+      213: -3357691156190978055
+    second: Dew_Heart_sheet_40
+  - first:
+      213: 3003557692644796919
+    second: Dew_Heart_sheet_41
+  - first:
+      213: 1057460756008198382
+    second: Dew_Heart_sheet_42
+  - first:
+      213: -5595760025164396589
+    second: Dew_Heart_sheet_43
+  - first:
+      213: -931975257343879185
+    second: Dew_Heart_sheet_44
+  - first:
+      213: -6883745490409094681
+    second: Dew_Heart_sheet_45
+  - first:
+      213: -5143636093371429541
+    second: Dew_Heart_sheet_46
+  - first:
+      213: 6105496164095878404
+    second: Dew_Heart_sheet_47
+  - first:
+      213: -5761117497970809067
+    second: Dew_Heart_sheet_48
+  - first:
+      213: 5869848709493042171
+    second: Dew_Heart_sheet_49
+  - first:
+      213: -7516702254705563291
+    second: Dew_Heart_sheet_50
+  - first:
+      213: -4440816145362069162
+    second: Dew_Heart_sheet_51
+  - first:
+      213: -3097528430248430902
+    second: Dew_Heart_sheet_52
+  - first:
+      213: -8049058950598699918
+    second: Dew_Heart_sheet_53
+  - first:
+      213: -3825059881669359041
+    second: Dew_Heart_sheet_54
+  - first:
+      213: 4964433836626287906
+    second: Dew_Heart_sheet_55
+  - first:
+      213: 8061577959055362851
+    second: Dew_Heart_sheet_56
+  - first:
+      213: -950302716408671393
+    second: Dew_Heart_sheet_57
+  - first:
+      213: 1657573253724074921
+    second: Dew_Heart_sheet_58
+  - first:
+      213: -7799895709110508940
+    second: Dew_Heart_sheet_59
+  - first:
+      213: 2478234509140174673
+    second: Dew_Heart_sheet_60
+  - first:
+      213: 3356883671127239815
+    second: Dew_Heart_sheet_61
+  - first:
+      213: 5519854183156556597
+    second: Dew_Heart_sheet_62
+  - first:
+      213: 807292818698209177
+    second: Dew_Heart_sheet_63
+  - first:
+      213: 6618768573899349297
+    second: Dew_Heart_sheet_64
+  - first:
+      213: -5850265689599505135
+    second: Dew_Heart_sheet_65
+  - first:
+      213: -5755558864195361121
+    second: Dew_Heart_sheet_66
+  - first:
+      213: -6106956825850238565
+    second: Dew_Heart_sheet_67
+  - first:
+      213: 7801587112123782733
+    second: Dew_Heart_sheet_68
+  - first:
+      213: -5135790596918157733
+    second: Dew_Heart_sheet_69
+  - first:
+      213: -7093595930414461307
+    second: Dew_Heart_sheet_70
+  - first:
+      213: -4610982131238376201
+    second: Dew_Heart_sheet_71
+  - first:
+      213: -7530798747362692083
+    second: Dew_Heart_sheet_72
+  - first:
+      213: 7766637128787559086
+    second: Dew_Heart_sheet_73
+  - first:
+      213: 1937164893328395168
+    second: Dew_Heart_sheet_74
+  - first:
+      213: 5070041268603814144
+    second: Dew_Heart_sheet_75
+  - first:
+      213: 1524596615124600599
+    second: Dew_Heart_sheet_76
+  - first:
+      213: -7324361025851251921
+    second: Dew_Heart_sheet_77
+  - first:
+      213: -5330923316332409208
+    second: Dew_Heart_sheet_78
+  - first:
+      213: 7164345566018515098
+    second: Dew_Heart_sheet_79
+  - first:
+      213: -4064880531194451113
+    second: Dew_Heart_sheet_80
+  - first:
+      213: -7184201539820796266
+    second: Dew_Heart_sheet_81
+  - first:
+      213: 4293239415136206065
+    second: Dew_Heart_sheet_82
+  - first:
+      213: 4616454108494815542
+    second: Dew_Heart_sheet_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7a0ea533fec5fa0800000000000000
+      internalID: -5810506415367739412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3089eb94885cfb30800000000000000
+      internalID: 4322427068943532092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6d2b782620e9d70800000000000000
+      internalID: 9051674923267970732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3b8fa9f58a330f0800000000000000
+      internalID: -1138381152219253841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2bb2582f669c5c0800000000000000
+      internalID: -4194708386116554002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0255f33f2bd1c9ca0800000000000000
+      internalID: -6008895148396686048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1d1c7a895071890800000000000000
+      internalID: -7487509702272495128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdb704b125065d40800000000000000
+      internalID: 5572647231230033333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9bd61ed91fada10800000000000000
+      internalID: 1935124650303273445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bc23bda612a33c0800000000000000
+      internalID: -4379150944836596899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae91ed584493b2bd0800000000000000
+      internalID: -2653964588938290710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c35b4ae8083e550800000000000000
+      internalID: 6188931663074245789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3146115d8d6daecf0800000000000000
+      internalID: -222129004825451501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254bb74ebdaa0b1a0800000000000000
+      internalID: -6795743976294206382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5977a0095765e30800000000000000
+      internalID: 4491906939859998168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc18144e28d1a680800000000000000
+      internalID: -8745471308154266423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8c2b55655f62de0800000000000000
+      internalID: -1358128486451853141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c449e2beba87870800000000000000
+      internalID: 8680877308343766087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126642a6c38356c90800000000000000
+      internalID: -7177268599015053791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dew_Heart_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0c1d50c958e4080800000000000000
+      internalID: -9201270083512319824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 382b1e0c71c103541aa0d3772e86e99e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":3.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Dew_Heart_sheet_0: -5810506415367739412
+      Dew_Heart_sheet_1: 4322427068943532092
+      Dew_Heart_sheet_10: -2653964588938290710
+      Dew_Heart_sheet_11: 6188931663074245789
+      Dew_Heart_sheet_12: -222129004825451501
+      Dew_Heart_sheet_13: -6795743976294206382
+      Dew_Heart_sheet_14: 4491906939859998168
+      Dew_Heart_sheet_15: -8745471308154266423
+      Dew_Heart_sheet_16: -1358128486451853141
+      Dew_Heart_sheet_17: 8680877308343766087
+      Dew_Heart_sheet_18: -7177268599015053791
+      Dew_Heart_sheet_19: -9201270083512319824
+      Dew_Heart_sheet_2: 9051674923267970732
+      Dew_Heart_sheet_3: -1138381152219253841
+      Dew_Heart_sheet_4: -4194708386116554002
+      Dew_Heart_sheet_5: -6008895148396686048
+      Dew_Heart_sheet_6: -7487509702272495128
+      Dew_Heart_sheet_7: 5572647231230033333
+      Dew_Heart_sheet_8: 1935124650303273445
+      Dew_Heart_sheet_9: -4379150944836596899
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
