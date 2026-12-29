@@ -5,6 +5,8 @@ public class spellManager : MonoBehaviour
 {
     public enemySpawner enemySpawner;
     public playerHealth playerHealth;
+    public hapticFeedback hapticFeedback;
+    public cardController cardController;
 
     public float damageMultiplier = 1.0f; // Default damage multiplier
 
@@ -41,10 +43,12 @@ public class spellManager : MonoBehaviour
         if (enemySpawner.enemy != null)
         {
             Instantiate(fireSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            hapticFeedback.LongVibration();
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= fireDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Fire spell cast! Enemy takes " + fireDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
+            cardController.EndTurn();
         }
     }
 
@@ -58,11 +62,13 @@ public class spellManager : MonoBehaviour
         if (enemySpawner.enemy != null)
         {
             Instantiate(frostSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            hapticFeedback.LongVibration();
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= frostDamage * damageMultiplier;
             enemySpawner.enemy.turnCounter += frostTurnIncrease; // Increase the enemy's turn counter by the specified amount
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Frost spell cast! Enemy takes " + frostDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
+            cardController.EndTurn();
         }
     }
 
@@ -76,11 +82,13 @@ public class spellManager : MonoBehaviour
         if (enemySpawner.enemy != null)
         {
             Instantiate(acidSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            hapticFeedback.LongVibration();
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= acidDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             damageMultiplier += acidDamageMultiplier; // Increase the damage multiplier by the specified amount
             Debug.Log("Acid spell cast! Enemy takes " + acidDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
+            cardController.EndTurn();
         }
     }
 
@@ -94,10 +102,12 @@ public class spellManager : MonoBehaviour
         if (enemySpawner.enemy != null)
         {
             Instantiate(earthSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            hapticFeedback.LongVibration();
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= earthDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Earth spell cast! Enemy takes " + earthDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
+            cardController.EndTurn();
         }
     }
 
@@ -111,10 +121,12 @@ public class spellManager : MonoBehaviour
         if (enemySpawner.enemy != null)
         {
             Instantiate(psychicSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            hapticFeedback.LongVibration();
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= psychicDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Psychic spell cast! Enemy takes " + psychicDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
+            cardController.EndTurn();
         }
     }
 
@@ -128,6 +140,7 @@ public class spellManager : MonoBehaviour
         if (enemySpawner.enemy != null)
         {
             Instantiate(vampSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            hapticFeedback.LongVibration();
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= vampDamage * damageMultiplier;
             float tempDamage = vampDamage * damageMultiplier;
@@ -137,6 +150,7 @@ public class spellManager : MonoBehaviour
             float heal = tempDamage * vampHealAmount;
             playerHealth.currentHealth += heal;
             Debug.Log("Player heals for " + heal + " health.");
+            cardController.EndTurn();
         }
     }
 
@@ -150,10 +164,12 @@ public class spellManager : MonoBehaviour
         if (enemySpawner.enemy != null)
         {
             Instantiate(shieldSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            hapticFeedback.LongVibration();
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             playerHealth.shieldActive = true;
             playerHealth.shieldDamage += shieldDamage;
             Debug.Log("Shield spell cast! Player takes no damage this turn.");
+            cardController.EndTurn();
         }
     }
 
@@ -167,11 +183,13 @@ public class spellManager : MonoBehaviour
         if (enemySpawner.enemy != null)
         {
             Instantiate(poisonSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            hapticFeedback.LongVibration();
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.isPoisoned = true;
             enemySpawner.enemy.poisonDamage = poisonDamage;
             enemySpawner.enemy.poisonTurns = poisonTurns;
             Debug.Log("Poison spell cast! Enemy is poisoned for " + poisonTurns + " turns, taking " + poisonDamage + " damage per turn.");
+            cardController.EndTurn();
         }
     }
 
@@ -183,8 +201,10 @@ public class spellManager : MonoBehaviour
     IEnumerator HealSpell() 
     {
         Instantiate(healSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+        hapticFeedback.LongVibration();
         yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying heal
         playerHealth.currentHealth += healAmount;
         Debug.Log("Heal spell cast! Player heals for " + healAmount + " health.");
+        cardController.EndTurn();
     }
 }

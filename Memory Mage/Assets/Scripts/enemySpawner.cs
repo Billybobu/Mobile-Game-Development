@@ -8,6 +8,7 @@ public class enemySpawner : MonoBehaviour
     public enemy enemy;
     public playerHealth playerHealth;
     public scoreManager scoreManager;
+    public hapticFeedback hapticFeedback;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -56,11 +57,11 @@ public class enemySpawner : MonoBehaviour
 
     IEnumerator Attack() 
     {
-        yield return new WaitForSeconds(1.5f); // Wait for 1.5 seconds before starting the attack animation
         if (enemy != null)
         {
             enemy.StartAttack();
             yield return new WaitForSeconds(0.8f); // Wait for 0.8 seconds before applying damage
+            hapticFeedback.LongVibration(); // Call the LongVibration method in the hapticFeedback script
             if (playerHealth.shieldActive)
             {
                 enemy.currentHealth -= playerHealth.shieldDamage;

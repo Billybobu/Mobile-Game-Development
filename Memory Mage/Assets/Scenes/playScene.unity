@@ -580,6 +580,7 @@ MonoBehaviour:
   isCheckingMatch: 0
   spellManager: {fileID: 1818595826}
   enemySpawner: {fileID: 1890621133}
+  hapticFeedback: {fileID: 1449223042}
   totalTurns: 0
   totalMatches: 0
 --- !u!1 &491527348
@@ -1761,6 +1762,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e0773d78bd96ce449600b4167f2d4c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::toPlayScene
+--- !u!114 &1449223042 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: -1446821984411485702, guid: a62ec81c4df15a647884d882be7fffbb, type: 3}
+  m_PrefabInstance: {fileID: 1449223040}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49261b27a55693b4e8f829a66876da81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::hapticFeedback
 --- !u!1 &1615342545
 GameObject:
   m_ObjectHideFlags: 0
@@ -1982,6 +1994,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::spellManager
   enemySpawner: {fileID: 1890621133}
   playerHealth: {fileID: 1818595827}
+  hapticFeedback: {fileID: 1449223042}
+  cardController: {fileID: 431883926}
   damageMultiplier: 1
   fireDamage: 20
   fireSpell: {fileID: 7179359882600029567, guid: 9a0f64297f50af84f9173819ce77e50d, type: 3}
@@ -2164,6 +2178,7 @@ MonoBehaviour:
   enemy: {fileID: 0}
   playerHealth: {fileID: 1818595827}
   scoreManager: {fileID: 1818595828}
+  hapticFeedback: {fileID: 1449223042}
 --- !u!1 &1964349664
 GameObject:
   m_ObjectHideFlags: 0
