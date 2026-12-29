@@ -18,14 +18,20 @@ public class enemySpawner : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (enemy.currentHealth <= 0)
+        if (enemy != null)
         {
-            KillEnemy();
+            if (enemy.currentHealth <= 0)
+            {
+                StartCoroutine(KillEnemy());
+            }
         }
-        if (enemy.turnCounter <= 0)
+        if (enemy != null)
         {
-            StartCoroutine(Attack());
-            enemy.turnCounter = enemy.turnsToHit;
+            if (enemy.turnCounter <= 0)
+            {
+                StartCoroutine(Attack());
+                enemy.turnCounter = enemy.turnsToHit;
+            }
         }
     }
 
@@ -36,32 +42,37 @@ public class enemySpawner : MonoBehaviour
         enemy = enemyInstance.GetComponent<enemy>();
     }
 
-    void KillEnemy()
+    IEnumerator KillEnemy()
     {
         if (enemy != null)
         {
             scoreManager.enemyKillScore += enemy.killScore;
             enemy.Die();
             enemy = null;
+            yield return new WaitForSeconds(1f); // Wait for 1 second before spawning a new enemy
             SpawnEnemy();
         }
     }
 
     IEnumerator Attack() 
     {
-        enemy.StartAttack();
-        yield return new WaitForSeconds(0.8f); // Wait for 0.8 seconds before applying damage
-        if (playerHealth.shieldActive)
+        yield return new WaitForSeconds(1.5f); // Wait for 1.5 seconds before starting the attack animation
+        if (enemy != null)
         {
-            enemy.currentHealth -= playerHealth.shieldDamage;
-            Debug.Log("Player's shield breaks and deals " + playerHealth.shieldDamage + ". Enemy Health: " + enemy.currentHealth);
-            playerHealth.shieldActive = false;
-            playerHealth.shieldDamage = 0f;
-        }
-        else
-        {
-            playerHealth.currentHealth -= enemy.damage;
-            Debug.Log("Player takes " + enemy.damage + " damage! Player health: " + playerHealth.currentHealth);
+            enemy.StartAttack();
+            yield return new WaitForSeconds(0.8f); // Wait for 0.8 seconds before applying damage
+            if (playerHealth.shieldActive)
+            {
+                enemy.currentHealth -= playerHealth.shieldDamage;
+                Debug.Log("Player's shield breaks and deals " + playerHealth.shieldDamage + ". Enemy Health: " + enemy.currentHealth);
+                playerHealth.shieldActive = false;
+                playerHealth.shieldDamage = 0f;
+            }
+            else
+            {
+                playerHealth.currentHealth -= enemy.damage;
+                Debug.Log("Player takes " + enemy.damage + " damage! Player health: " + playerHealth.currentHealth);
+            }
         }
     }
 }
