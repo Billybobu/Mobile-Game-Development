@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class spellManager : MonoBehaviour
 {
@@ -8,23 +9,39 @@ public class spellManager : MonoBehaviour
     public float damageMultiplier = 1.0f; // Default damage multiplier
 
     public float fireDamage;
+    public GameObject fireSpell;
     public float frostDamage;
     public int frostTurnIncrease;
+    public GameObject frostSpell;
     public float acidDamage;
     public float acidDamageMultiplier;
+    public GameObject acidSpell;
     public float earthDamage;
+    public GameObject earthSpell;
     public float psychicDamage;
+    public GameObject psychicSpell;
     public float vampDamage;
     public float vampHealAmount;
+    public GameObject vampSpell;
     public float shieldDamage;
+    public GameObject shieldSpell;
     public float poisonDamage;
     public float poisonTurns;
+    public GameObject poisonSpell;
     public float healAmount;
+    public GameObject healSpell;
 
     public void CastFireSpell()
     {
+        StartCoroutine(FireSpell());
+    }
+
+    IEnumerator FireSpell()
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(fireSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= fireDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Fire spell cast! Enemy takes " + fireDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
@@ -33,8 +50,15 @@ public class spellManager : MonoBehaviour
 
     public void CastFrostSpell()
     {
+        StartCoroutine(FrostSpell());
+    }
+
+    IEnumerator FrostSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(frostSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= frostDamage * damageMultiplier;
             enemySpawner.enemy.turnCounter += frostTurnIncrease; // Increase the enemy's turn counter by the specified amount
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
@@ -44,8 +68,15 @@ public class spellManager : MonoBehaviour
 
     public void CastAcidSpell()
     {
+        StartCoroutine(AcidSpell());
+    }
+
+    IEnumerator AcidSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(acidSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= acidDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             damageMultiplier += acidDamageMultiplier; // Increase the damage multiplier by the specified amount
@@ -55,8 +86,15 @@ public class spellManager : MonoBehaviour
 
     public void CastEarthSpell()
     {
+        StartCoroutine(EarthSpell());
+    }
+
+    IEnumerator EarthSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(earthSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= earthDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Earth spell cast! Enemy takes " + earthDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
@@ -65,8 +103,15 @@ public class spellManager : MonoBehaviour
 
     public void CastPsychicSpell()
     {
+        StartCoroutine(PsychicSpell());
+    }
+
+    IEnumerator PsychicSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(psychicSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= psychicDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Psychic spell cast! Enemy takes " + psychicDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
@@ -75,8 +120,15 @@ public class spellManager : MonoBehaviour
 
     public void CastVampSpell()
     {
+        StartCoroutine(VampSpell());
+    }
+
+    IEnumerator VampSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(vampSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= vampDamage * damageMultiplier;
             float tempDamage = vampDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
@@ -90,8 +142,15 @@ public class spellManager : MonoBehaviour
 
     public void CastShieldSpell()
     {
+        StartCoroutine(ShieldSpell());
+    }
+
+    IEnumerator ShieldSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(shieldSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             playerHealth.shieldActive = true;
             playerHealth.shieldDamage += shieldDamage;
             Debug.Log("Shield spell cast! Player takes no damage this turn.");
@@ -100,8 +159,15 @@ public class spellManager : MonoBehaviour
 
     public void CastPoisonSpell()
     {
+        StartCoroutine(PoisonSpell());
+    }
+
+    IEnumerator PoisonSpell() 
+    {
         if (enemySpawner.enemy != null)
         {
+            Instantiate(poisonSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+            yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.isPoisoned = true;
             enemySpawner.enemy.poisonDamage = poisonDamage;
             enemySpawner.enemy.poisonTurns = poisonTurns;
@@ -111,6 +177,13 @@ public class spellManager : MonoBehaviour
 
     public void CastHealSpell()
     {
+        StartCoroutine(HealSpell());
+    }
+
+    IEnumerator HealSpell() 
+    {
+        Instantiate(healSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
+        yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying heal
         playerHealth.currentHealth += healAmount;
         Debug.Log("Heal spell cast! Player heals for " + healAmount + " health.");
     }
