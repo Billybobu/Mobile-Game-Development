@@ -21,6 +21,7 @@ public class cardController : MonoBehaviour
 
     public spellManager spellManager; // Reference to the spellManager script
     public enemySpawner enemySpawner; // Reference to the enemySpawner script
+    public hapticFeedback hapticFeedback; // Reference to the hapticFeedback script
 
     public int totalTurns;
     public int totalMatches;
@@ -65,6 +66,7 @@ public class cardController : MonoBehaviour
         if (selectedCard.isSelected == false)
         {
             selectedCard.Show();
+            hapticFeedback.ShortVibration(); // Call the ShortVibration method in the hapticFeedback script
             if (firstSelected == null)
             {
                 firstSelected = selectedCard.gameObject;

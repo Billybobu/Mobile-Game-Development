@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3188028023699476976}
   - component: {fileID: 7732001141878362546}
+  - component: {fileID: -1446821984411485702}
   m_Layer: 0
   m_Name: sceneManager
   m_TagString: Untagged
@@ -44,3 +45,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e0773d78bd96ce449600b4167f2d4c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::toPlayScene
+--- !u!114 &-1446821984411485702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3570388722146269038}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49261b27a55693b4e8f829a66876da81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::hapticFeedback
