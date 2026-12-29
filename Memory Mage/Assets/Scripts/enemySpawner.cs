@@ -57,7 +57,6 @@ public class enemySpawner : MonoBehaviour
 
     IEnumerator Attack() 
     {
-        yield return new WaitForSeconds(1.5f); // Wait for 1.5 seconds before starting the attack animation
         if (enemy != null)
         {
             enemy.StartAttack();

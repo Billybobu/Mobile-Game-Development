@@ -1995,6 +1995,7 @@ MonoBehaviour:
   enemySpawner: {fileID: 1890621133}
   playerHealth: {fileID: 1818595827}
   hapticFeedback: {fileID: 1449223042}
+  cardController: {fileID: 431883926}
   damageMultiplier: 1
   fireDamage: 20
   fireSpell: {fileID: 7179359882600029567, guid: 9a0f64297f50af84f9173819ce77e50d, type: 3}
