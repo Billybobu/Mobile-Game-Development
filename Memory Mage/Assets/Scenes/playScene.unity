@@ -2192,6 +2192,7 @@ MonoBehaviour:
   playerHealth: {fileID: 1818595827}
   scoreManager: {fileID: 1818595828}
   hapticFeedback: {fileID: 1449223042}
+  audioManager: {fileID: 383664275}
 --- !u!1 &1964349664
 GameObject:
   m_ObjectHideFlags: 0

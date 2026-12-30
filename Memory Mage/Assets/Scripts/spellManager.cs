@@ -47,6 +47,7 @@ public class spellManager : MonoBehaviour
             hapticFeedback.LongVibration();
             audioManager.PlaySFX(audioManager.fire);
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
+            audioManager.PlaySFX(enemySpawner.enemy.hurt);
             enemySpawner.enemy.currentHealth -= fireDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Fire spell cast! Enemy takes " + fireDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
@@ -67,6 +68,7 @@ public class spellManager : MonoBehaviour
             hapticFeedback.LongVibration();
             audioManager.PlaySFX(audioManager.frost);
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
+            audioManager.PlaySFX(enemySpawner.enemy.hurt);
             enemySpawner.enemy.currentHealth -= frostDamage * damageMultiplier;
             enemySpawner.enemy.turnCounter += frostTurnIncrease; // Increase the enemy's turn counter by the specified amount
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
@@ -88,6 +90,7 @@ public class spellManager : MonoBehaviour
             hapticFeedback.LongVibration();
             audioManager.PlaySFX(audioManager.acid);
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
+            audioManager.PlaySFX(enemySpawner.enemy.hurt);
             enemySpawner.enemy.currentHealth -= acidDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             damageMultiplier += acidDamageMultiplier; // Increase the damage multiplier by the specified amount
@@ -109,6 +112,7 @@ public class spellManager : MonoBehaviour
             hapticFeedback.LongVibration();
             audioManager.PlaySFX(audioManager.earth);
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
+            audioManager.PlaySFX(enemySpawner.enemy.hurt);
             enemySpawner.enemy.currentHealth -= earthDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Earth spell cast! Enemy takes " + earthDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
@@ -129,6 +133,7 @@ public class spellManager : MonoBehaviour
             hapticFeedback.LongVibration();
             audioManager.PlaySFX(audioManager.psychic);
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
+            audioManager.PlaySFX(enemySpawner.enemy.hurt);
             enemySpawner.enemy.currentHealth -= psychicDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
             Debug.Log("Psychic spell cast! Enemy takes " + psychicDamage + " damage. Enemy health: " + enemySpawner.enemy.currentHealth);
@@ -149,6 +154,7 @@ public class spellManager : MonoBehaviour
             hapticFeedback.LongVibration();
             audioManager.PlaySFX(audioManager.vamp);
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
+            audioManager.PlaySFX(enemySpawner.enemy.hurt);
             enemySpawner.enemy.currentHealth -= vampDamage * damageMultiplier;
             float tempDamage = vampDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
