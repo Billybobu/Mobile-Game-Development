@@ -7,6 +7,7 @@ public class spellManager : MonoBehaviour
     public playerHealth playerHealth;
     public hapticFeedback hapticFeedback;
     public cardController cardController;
+    public audioManager audioManager;
 
     public float damageMultiplier = 1.0f; // Default damage multiplier
 
@@ -44,6 +45,7 @@ public class spellManager : MonoBehaviour
         {
             Instantiate(fireSpell, enemySpawner.enemy.transform.position, Quaternion.identity);
             hapticFeedback.LongVibration();
+            audioManager.PlaySFX(audioManager.fire);
             yield return new WaitForSeconds(1f); // Wait for 1 seconds before applying damage
             enemySpawner.enemy.currentHealth -= fireDamage * damageMultiplier;
             damageMultiplier = 1.0f; // Reset the damage multiplier after casting
