@@ -6,6 +6,9 @@ public class audioManager : MonoBehaviour
     public AudioSource sfxSource;
 
     public AudioClip background;
+    public AudioClip card;
+    public AudioClip match;
+    public AudioClip incorrect;
     public AudioClip fire;
     public AudioClip frost;
     public AudioClip poison;

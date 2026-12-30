@@ -49,6 +49,9 @@ MonoBehaviour:
   musicSource: {fileID: 1649572100943238589}
   sfxSource: {fileID: 4167690253392742693}
   background: {fileID: 0}
+  card: {fileID: 8300000, guid: 3e9507d6bc2073448871cf4bbb40a9da, type: 3}
+  match: {fileID: 8300000, guid: aea107aea3c838a468c7e4aae733c829, type: 3}
+  incorrect: {fileID: 8300000, guid: 9acf064416ec0174a969b80f9218ca47, type: 3}
   fire: {fileID: 8300000, guid: eb6c34c50bec9ed4f9c5728028310e98, type: 3}
   frost: {fileID: 8300000, guid: 79c66caf342cf9d4e8fd13afbec7dec7, type: 3}
   poison: {fileID: 8300000, guid: d69486761379b614b9b6f3c4c499bb72, type: 3}
