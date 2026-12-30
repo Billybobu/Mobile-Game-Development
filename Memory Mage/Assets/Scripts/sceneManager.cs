@@ -22,7 +22,14 @@ public class sceneManager : MonoBehaviour
 
     public void LoadPlayScene()
     {
+        StartCoroutine(PlayScene());
+    }
+
+    IEnumerator PlayScene() 
+    {
         audioManager.PlaySFX(audioManager.card);
+        hapticFeedback.ShortVibration();
+        yield return new WaitForSeconds(0.1f);
         SceneManager.LoadScene("PlayScene");
     }
 
