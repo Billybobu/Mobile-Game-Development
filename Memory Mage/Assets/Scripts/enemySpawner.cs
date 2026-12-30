@@ -9,6 +9,7 @@ public class enemySpawner : MonoBehaviour
     public playerHealth playerHealth;
     public scoreManager scoreManager;
     public hapticFeedback hapticFeedback;
+    public audioManager audioManager;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -60,10 +61,12 @@ public class enemySpawner : MonoBehaviour
         if (enemy != null)
         {
             enemy.StartAttack();
+            audioManager.PlaySFX(enemy.attack);
             yield return new WaitForSeconds(0.8f); // Wait for 0.8 seconds before applying damage
             hapticFeedback.LongVibration(); // Call the LongVibration method in the hapticFeedback script
             if (playerHealth.shieldActive)
             {
+                audioManager.PlaySFX(audioManager.shieldBreak);
                 enemy.currentHealth -= playerHealth.shieldDamage;
                 Debug.Log("Player's shield breaks and deals " + playerHealth.shieldDamage + ". Enemy Health: " + enemy.currentHealth);
                 playerHealth.shieldActive = false;

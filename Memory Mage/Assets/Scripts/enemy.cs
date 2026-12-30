@@ -13,6 +13,8 @@ public class enemy : MonoBehaviour
     public float poisonDamage;
     public float poisonTurns;
     public int killScore;
+    public AudioClip attack;
+    public AudioClip hurt;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

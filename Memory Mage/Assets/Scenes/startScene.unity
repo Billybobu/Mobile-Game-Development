@@ -541,6 +541,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e0773d78bd96ce449600b4167f2d4c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::toPlayScene
+--- !u!114 &1170310037 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: -1446821984411485702, guid: a62ec81c4df15a647884d882be7fffbb, type: 3}
+  m_PrefabInstance: {fileID: 6595056545297225592}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49261b27a55693b4e8f829a66876da81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::hapticFeedback
 --- !u!1 &1454338519
 GameObject:
   m_ObjectHideFlags: 0
@@ -1008,6 +1019,78 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2031645696
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2328433312380659798, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.03889
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328433312380659798, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.02505
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328433312380659798, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328433312380659798, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328433312380659798, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328433312380659798, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328433312380659798, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328433312380659798, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328433312380659798, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328433312380659798, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5213110413276575009, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+      propertyPath: m_Name
+      value: audioManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 6806549541311760940, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+      propertyPath: background
+      value: 
+      objectReference: {fileID: 8300000, guid: a5f8fa8ee63667c4d98e348262115fac, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+--- !u!114 &2031645697 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6806549541311760940, guid: 36255023d78ee974c9d2aeb8e0f7f46b, type: 3}
+  m_PrefabInstance: {fileID: 2031645696}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f996ff72c47e3634e86d2ac1d56c82a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::audioManager
 --- !u!1001 &6595056545297225592
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1060,6 +1143,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: sceneManager
       objectReference: {fileID: 0}
+    - target: {fileID: 7732001141878362546, guid: a62ec81c4df15a647884d882be7fffbb, type: 3}
+      propertyPath: audioManager
+      value: 
+      objectReference: {fileID: 2031645697}
+    - target: {fileID: 7732001141878362546, guid: a62ec81c4df15a647884d882be7fffbb, type: 3}
+      propertyPath: hapticFeedback
+      value: 
+      objectReference: {fileID: 1170310037}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1073,3 +1164,4 @@ SceneRoots:
   - {fileID: 1836880618}
   - {fileID: 1962239599}
   - {fileID: 6595056545297225592}
+  - {fileID: 2031645696}

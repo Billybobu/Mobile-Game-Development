@@ -22,6 +22,7 @@ public class cardController : MonoBehaviour
     public spellManager spellManager; // Reference to the spellManager script
     public enemySpawner enemySpawner; // Reference to the enemySpawner script
     public hapticFeedback hapticFeedback; // Reference to the hapticFeedback script
+    public audioManager audioManager;
 
     public int totalTurns;
     public int totalMatches;
@@ -67,6 +68,7 @@ public class cardController : MonoBehaviour
         {
             selectedCard.Show();
             hapticFeedback.ShortVibration(); // Call the ShortVibration method in the hapticFeedback script
+            audioManager.PlaySFX(audioManager.card);
             if (firstSelected == null)
             {
                 firstSelected = selectedCard.gameObject;
@@ -86,6 +88,7 @@ public class cardController : MonoBehaviour
         yield return new WaitForSeconds(1f); // Wait for 1 second before checking for a match
         if (firstSelected.GetComponent<card>().iconSprite == secondSelected.GetComponent<card>().iconSprite)
         {
+            audioManager.PlaySFX(audioManager.match);
             matchCount++; // Increment the match count
             totalMatches++; // Increment the total matches counter
             SpellTypeCheck(); // Call the SpellTypeCheck method to check the type of the matched spell
@@ -99,6 +102,7 @@ public class cardController : MonoBehaviour
         else
         {
             // If the two selected cards do not match, hide them again
+            audioManager.PlaySFX(audioManager.incorrect);
             firstSelected.GetComponent<card>().Hide();
             secondSelected.GetComponent<card>().Hide();
             EndTurn(); // Call the EndTurn method to reset the selected cards and increment the turn counter

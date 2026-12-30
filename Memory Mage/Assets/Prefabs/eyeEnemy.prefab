@@ -115,6 +115,8 @@ MonoBehaviour:
   poisonDamage: 0
   poisonTurns: 0
   killScore: 300
+  attack: {fileID: 8300000, guid: 3b48125eb72688c4cbffd7bfd92c6879, type: 3}
+  hurt: {fileID: 8300000, guid: d11f0e9b37e67984e932031fbe06baef, type: 3}
 --- !u!95 &5657293093197450754
 Animator:
   serializedVersion: 7
